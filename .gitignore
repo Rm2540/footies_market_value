@@ -1,0 +1,5 @@
+venv/
+MARKET VALUE.code-workspace
+data_preview.ipynb
+mlartifacts/
+mlflow.db

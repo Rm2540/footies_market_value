@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+mlflow
+pyyaml
+dvc
+dvc-s3
+pickle
